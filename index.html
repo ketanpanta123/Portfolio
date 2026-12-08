@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panta Sai Ketan Reddy — Backend Developer</title>
+<meta name="description" content="Backend and AI projects by Panta Sai Ketan Reddy, a computer science student at IIIT Kottayam.">
+<style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #faf9f5; color: #24251f; font: 17px/1.65 system-ui, sans-serif; --accent: #305947; --line: #deded5; }
+main, header, footer { width: min(960px, 88%); margin: auto; }
+header, nav, footer, .row, .actions { display: flex; align-items: center; gap: 22px; }
+header { min-height: 76px; border-bottom: 1px solid var(--line); }
+nav { width: 100%; flex-wrap: wrap; font-size: 15px; }
+nav .btn { margin-left: auto; }
+a { color: var(--accent); text-underline-offset: 4px; }
+a:hover { color: #172c23; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.btn { display: inline-block; border: 1px solid #a4b0a0; border-radius: 6px; padding: 7px 14px; text-decoration: none; }
+.solid { background: var(--accent); color: white; border-color: var(--accent); }
+.solid:hover { background: #244737; color: white; }
+.hero { display: grid; grid-template-columns: 1.35fr 1fr; gap: 48px; align-items: center; padding: clamp(56px, 10vw, 108px) 0; }
+h1, h2, h3, p { margin: 0; }
+h1, h2 { font-family: Georgia, serif; font-weight: 400; letter-spacing: -.045em; line-height: 1.03; }
+h1 { font-size: clamp(52px, 9vw, 96px); margin: 14px 0 22px; }
+h2 { font-size: clamp(34px, 5vw, 52px); margin-bottom: 25px; }
+p { color: #50534a; max-width: 62ch; }
+small, .mono { color: var(--accent); font-size: 14px; }
+.actions { flex-wrap: wrap; margin-top: 24px; font-size: 15px; }
+.block { border-top: 1px solid var(--line); padding: 52px 0; }
+.row, footer { justify-content: space-between; flex-wrap: wrap; }
+.row h2 { margin-bottom: 0; }
+.row { margin-bottom: 24px; }
+details { border-top: 1px solid var(--line); padding: 20px 0; }
+summary { cursor: pointer; font-size: 21px; font-weight: 600; }
+summary::marker { color: var(--accent); }
+details p, details .tags { margin-top: 12px; }
+.repo { display: inline-block; margin-top: 13px; font-size: 15px; }
+.tags { display: flex; gap: 8px; flex-wrap: wrap; }
+.tags span { font-size: 13px; border: 1px solid var(--line); border-radius: 5px; padding: 3px 8px; background: #fffefa; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; }
+.grid h3 { margin-top: 4px; }
+.grid p { margin: 8px 0 20px; }
+.email { font-size: clamp(17px,4vw,28px); overflow-wrap: anywhere; }
+footer { border-top: 1px solid var(--line); padding: 24px 0; font-size: 14px; }
+.code { margin: 0; padding: 22px; border: 1px solid #d4dcd1; background: #eef1e9; border-radius: 10px; }
+.code figcaption { padding-bottom: 12px; border-bottom: 1px solid #d4dcd1; }
+.code pre { margin: 16px 0 0; overflow: auto; font: clamp(11px, 1.65vw, 14px)/1.85 Consolas, monospace; }
+.code b { color: var(--accent); }
+.cursor { display: inline-block; width: .55em; height: 1em; vertical-align: -.1em; background: var(--accent); animation: blink 1s step-end 4; animation-fill-mode: forwards; }
+@keyframes blink { 50%, 100% { opacity: 0; } }
+@media(max-width: 700px) { .hero, .grid { grid-template-columns: 1fr; gap: 24px; } .hero { padding: 50px 0; } nav { gap: 12px; font-size: 14px; } .block { padding: 36px 0; } }
+@media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .cursor { display: none; } }
+
+body { background:#f7f3eb; --accent:#284d3d; }
+main, header, footer { width:min(1040px,88%); }
+.hero { gap:clamp(24px,7vw,84px); }
+.hero h1 { color:#243d30; }
+nav a:not(.btn) { text-decoration:none; }
+nav a:hover { text-decoration:underline; }
+.portrait { position:relative; justify-self:end; width:min(100%,360px); margin:0 12px 12px 0; aspect-ratio:1; background:#e4ced1; border-radius:50%; box-shadow:0 0 0 5px #f7f3eb, 0 0 0 6px #bf9da1; overflow:hidden; }
+.portrait img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 28%; }
+#projects details { background:#fffdf8; border:1px solid var(--line); border-radius:12px; margin-bottom:12px; padding:18px 22px; }
+#projects details:first-of-type { background:#e6ede2; border-color:#becfbc; }
+#projects details:hover { border-color:#8a9d88; }
+.repo { font-weight:650; }
+.bio { display:grid; gap:14px; margin-bottom:30px; }
+.bio p { max-width:75ch; }
+#about .grid { border-top:1px solid var(--line); padding-top:22px; }
+#contact { background:#263f32; color:#fffdf8; border-radius:14px; padding:32px clamp(20px,5vw,46px); margin-bottom:36px; }
+#contact a { color:#fffdf8; }
+@media(max-width:700px){ .portrait { justify-self:start; width:min(74vw,300px); } }
+</style></head><body id="top">
+<header><nav><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a><a class="btn" href="Ketan_Resume.pdf" download>Resume ↓</a></nav></header>
+<main><section class="hero"><div class="intro"><small>Computer Science at IIIT Kottayam</small>
+<h1>Sai Ketan<br>Panta</h1>
+<p>I study computer science at IIIT Kottayam, build backends, and explore how AI can make everyday software more useful.</p>
+<div class="actions"><a class="btn solid" href="#projects">View projects ↓</a><a href="https://github.com/ketanpanta123">GitHub ↗</a><a href="https://www.linkedin.com/in/sai-ketan-panta-065361384/">LinkedIn ↗</a></div></div>
+<figure class="portrait"><img src="portrait.png" alt="Sai Ketan Panta outdoors" width="1122" height="1402"></figure></section>
+<section class="block" id="projects"><div class="row"><h2>Projects</h2><a class="mono" href="https://github.com/ketanpanta123?tab=repositories">GitHub repositories ↗</a></div>
+<details open><summary>SupportFlow AI</summary><p>I built a support platform that keeps each organization’s tickets separate. Admins, agents and customers have different permissions. Agents can assign tickets, add private notes and track changes.</p><p>Gemini summarizes the conversation, estimates urgency and drafts a reply for an agent to review.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>Gemini API</span><span>JWT</span></div><a class="repo" href="https://github.com/ketanpanta123/SupportFlow-AI">View repository ↗</a></details>
+<details><summary>Task Flow</summary><p>I built a full-stack task manager where users can sign in, create tasks, edit them and remove them. The API uses JWT for authentication and stores tasks in SQLite.</p><div class="tags"><span>FastAPI</span><span>SQLite</span><span>JWT</span></div><a class="repo" href="https://github.com/ketanpanta123/TaskFlow">View repository ↗</a></details>
+<details><summary>NxtBite</summary><p>I built the customer and kitchen dashboards for a restaurant management platform in React.</p><div class="tags"><span>React</span><span>JavaScript</span></div></details>
+<details><summary>Student Complaint Management System</summary><p>I wrote a Java application that generates student and complaint IDs, records new complaints and lets users update their status or delete them.</p><div class="tags"><span>Java</span><span>Object-oriented programming</span></div></details></section>
+<section class="block" id="about"><h2>About me</h2><div class="bio"><p>I got into backend development by building APIs and learning how databases, authentication and application logic fit together. I'm now studying machine learning because I want to build AI products that help people with everyday work.</p><p>SupportFlow AI gave me a way to put that interest into practice. I used Gemini to summarize support tickets and draft replies, then built the workflow so agents could review drafts before sending them. I want to get better at building the whole product around features like that, including testing when they save time and where they fall short.</p></div><div class="grid"><div><small>Education · 2025–2029</small><h3>IIIT Kottayam</h3><p>I’m Panta Sai Ketan Reddy, a B.Tech student in Computer Science and Engineering with a 9.55/10 CGPA.</p>
+<small>Experience · Jan–Mar 2026</small><h3>Full Stack Developer Intern</h3><p>At DRDOT Solutions, I worked remotely with the development team to connect React components to APIs and Firebase.</p></div>
+<div><small>Technical skills</small><h3>Languages and tools</h3><p>Python, C, C++, Java and JavaScript</p><div class="tags"><span>FastAPI</span><span>REST APIs</span><span>SQLAlchemy</span><span>JWT</span><span>PostgreSQL</span><span>SQLite</span><span>MySQL</span><span>React</span><span>HTML</span><span>CSS</span><span>Gemini API</span><span>Git</span><span>GitHub</span><span>VS Code</span></div><br><small>Beyond coursework</small><p>I’ve solved 130+ LeetCode problems and compete on Codeforces. My team’s DepthWizard submission qualified in the college round of Smart India Hackathon 2026.</p></div></div></section>
+<section class="block" id="contact"><h2>Get in touch</h2><a class="email" href="mailto:ketanpanta123@gmail.com">ketanpanta123@gmail.com ↗</a><div class="actions"><a href="https://github.com/ketanpanta123">GitHub ↗</a><a href="https://www.linkedin.com/in/sai-ketan-panta-065361384/">LinkedIn ↗</a></div></section></main>
+<footer><span>Panta Sai Ketan Reddy · Kottayam, India</span><a href="#top">Back to top ↑</a></footer>
+</body></html>
